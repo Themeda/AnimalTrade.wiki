@@ -1,4 +1,4 @@
-Welcome to the AnimalTrade wiki!
+#  AnimalTrade 
 
 本项目采用GNU GPLv3开源协议
 -----
